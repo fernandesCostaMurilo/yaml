@@ -1,0 +1,23 @@
+nome: Dormir
+
+on: Ir dormir
+  push: comit
+    branches: [ main ]
+jobs:
+  gestao_academica:
+    runs-on: ubunto-latest
+    steps:
+      -name: 1.pegar o onibus
+      run: echo "Tenho que pegar meu onibus."
+      -name: 2.chegar em casa
+      run: echo "Tenho que descer do onibus ir para casa."
+      -name: 3.trocar de roupa
+      run: echo "Tenho que trocar a minha roupa."
+      -name: 4.treinar
+      run: echo "Tenho que ir treinar."
+      -name: 5.montar a minha marmita
+      run: echo "Tenho que montar a marmita para amanhã."
+      -name: 6.me arrumar para ir dormir
+      run: echo "Tenho que me arrumar para ir dormir."
+      -name: 7.dormir
+      run: echo "Tenho que deitar na cama e dormir."
